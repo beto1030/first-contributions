@@ -96,6 +96,7 @@ MICHAL!
 - [Sarthak Choudhary] (https://github.com/23f2002626-lab)
 - [Ankit Raj](https://github.com/ankitrajrules)  
 - [Jaideep Kalagara](https://github.com/jaideep-kalagara)
+- [Alberto Alvarado](https://github.com/beto1030)
 - [Dinithi Gunathilake](https://github.com/Dinithi-Gunathilake)
 - [Musses Gebremariam](https://github.com/MosesSG)
 - [Greevan Hari] (https://github.com/GreevanHari)
